@@ -27,7 +27,7 @@ O projeto foi guiado por duas perguntas de negócio principais:
 
 
 
-`[INSERIR IMAGEM DO DASHBOARD AQUI]`
+![Texto Alternativo](./Captura.png)
 
 ---
 
