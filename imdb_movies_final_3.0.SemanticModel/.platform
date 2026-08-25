@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "imdb_movies_final_3.0"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8701a464-8794-4a9c-b9d5-538380d3d14f"
+  }
+}
