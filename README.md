@@ -1,6 +1,6 @@
 # 🎬 Projeto IMDB Movies — Power BI
 
-Projeto desenvolvido para a disciplina **Business Intelligence II** (CEUB), como parte do **Exercício Prático I — Do Power Query ao Dashboard**. O objetivo foi aplicar todo o fluxo de um projeto de BI: ingestão de dados via CSV, tratamento e limpeza no Power Query (ETL), modelagem com colunas e medidas DAX, construção de um dashboard interativo e publicação/versionamento do projeto.
+Projeto desenvolvido para a disciplina **Business Intelligence I** (CEUB), como parte do **PROJETO FINAL**. O objetivo foi aplicar todo o fluxo de um projeto de BI: ingestão de dados via CSV, tratamento e limpeza no Power Query (ETL), modelagem com colunas e medidas DAX, construção de um dashboard interativo e publicação/versionamento do projeto.
 
 ---
 
